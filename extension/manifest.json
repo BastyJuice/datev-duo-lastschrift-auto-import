@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "SEPA-Import für DATEV (inoffiziell)",
+  "version": "1.0.0",
+  "description": "Importiert SEPA-Lastschriften in DATEV Unternehmen online. Sendet nichts an die Bank.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlS1jbVHlzqsqF/c0e3fljK0GuHRU5DU01KANN3Gcoitfk3+wPiimXtxeBELEWiToh5fM1Z5bB9BJAZNGvRMprpPdEB6CnuK8HFe5glAR7cIO/x0Gipxd7VvuVgMGmJ+DpTXaZsBk8ymBq57doM++LCRxlMAezqH+5LQRyVZx+WAN373ncQdPnhLxawMnZOo3WkduqrfshiE8Si8MeGk4GFu95s/L+w8CvdhgFQS0sqzyrNTUXpKxq2kPnfJDMiO5Jj9ZppmiOztEuk9qYY9t2XoIVU5i/wJykb4/ku9hqJMMJzxjFwkOhdjsOwaWxohTJ1yPgu4Fqk6S1ckFGCUXcQIDAQAB",
+  "permissions": ["nativeMessaging", "scripting", "alarms", "storage", "notifications"],
+  "host_permissions": ["https://*.apps.datev.de/*"],
+  "background": { "service_worker": "background.js" },
+  "icons": { "16": "icon16.png", "32": "icon32.png", "48": "icon48.png", "128": "icon128.png" },
+  "action": { "default_icon": { "16": "icon16.png", "32": "icon32.png", "48": "icon48.png", "128": "icon128.png" }, "default_popup": "popup.html", "default_title": "SEPA-Import" }
+}
